@@ -1,0 +1,8 @@
+@media(min-width: 760px){
+    .news-input{
+        width: 50%;
+    }
+}
+#nav a{
+    text-decoration: none;
+}
